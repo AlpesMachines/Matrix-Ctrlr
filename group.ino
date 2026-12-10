@@ -28,7 +28,7 @@ void InitGroupNote()
 }
 
 /////////////////////////////////////////////////////////
-// fill groupNote[] array with noteOn recieved
+// fill groupNote[] array with noteOn received
 /////////////////////////////////////////////////////////
 unsigned char FillGroupNote(byte pitch, byte velocity, byte channel)
 {
